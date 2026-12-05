@@ -1,0 +1,27 @@
+textarea {
+  width: 100%;
+  min-height: 3rem;
+  max-width: 1024px;
+}
+
+button {
+  padding: 10px 20px;
+  margin-right: 10px;
+}
+
+@media screen and (max-width: 1024px) {
+  body {
+    margin-top: 36px;
+    padding: 0;
+  }
+
+  #buttonContainer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #f2f2f2;
+    padding: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+}

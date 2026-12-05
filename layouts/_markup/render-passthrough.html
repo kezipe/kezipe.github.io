@@ -1,0 +1,6 @@
+{{- /* Emit TeX for MathJax with delimiters that distinguish inline from display math. */ -}}
+{{- if eq .Type "block" -}}
+\[{{ .Inner }}\]
+{{- else -}}
+\({{ .Inner }}\)
+{{- end -}}

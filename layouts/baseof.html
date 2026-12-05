@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale | default "en" }}">
+  {{- partial "head.html" . }}
+  <body>
+    {{- partial "header.html" . }}
+    <main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        {{- block "main" . }}{{ end }}
+      </div>
+    </main>
+    {{- partial "footer.html" . }}
+    {{- with .Params.scripts }}{{ range . }}
+    <script src="{{ . | relURL }}"></script>
+    {{- end }}{{ end }}
+    {{- if .Store.Get "math" | default .Params.math }}
+    {{- partial "mathjax.html" . }}
+    {{- end }}
+  </body>
+</html>

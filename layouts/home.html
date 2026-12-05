@@ -1,0 +1,7 @@
+{{ define "main" }}
+  {{- with index (where site.RegularPages "Section" "posts").ByDate.Reverse 0 }}
+  {{- $.Store.Set "math" .Params.math }}
+  <h2 class="post-list-heading">{{ $.Title }}</h2>
+  {{- partial "post.html" . }}
+  {{- end }}
+{{ end }}

@@ -1,0 +1,18 @@
+{{ define "main" }}
+<div class="home">
+  <h2 class="post-list-heading">Posts</h2>
+  <ul class="post-list">
+    {{- range (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+    <li>
+      <span class="post-meta">{{ .Date.Format site.Params.dateFormat }}</span>
+      <h3>
+        <a class="post-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </h3>
+    </li>
+    {{- end }}
+  </ul>
+  {{- with site.Home.OutputFormats.Get "atom" }}
+  <p class="rss-subscribe">Subscribe <a href="{{ .RelPermalink }}">via RSS</a></p>
+  {{- end }}
+</div>
+{{ end }}

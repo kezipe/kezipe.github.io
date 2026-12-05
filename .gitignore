@@ -1,6 +1,6 @@
-_site
-.sass-cache
-.jekyll-cache
-.jekyll-metadata
-vendor
+# Hugo build output and caches
+/public/
+/resources/_gen/
+/.hugo_build.lock
+
 .DS_Store
