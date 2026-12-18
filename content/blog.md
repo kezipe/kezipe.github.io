@@ -1,5 +1,5 @@
 ---
 title: Blog
 layout: blog
-url: /blog.html
+url: /blog
 ---

@@ -1,6 +1,6 @@
 ---
 title: About
-url: /about.html
+url: /about
 ---
 ![](https://res.cloudinary.com/solid-apps-inc/image/upload/v1650747092/SolidAppsAsset/2017/Photo_of_myself_working_on_an_iOS_app_dm4wjj.jpg)
 

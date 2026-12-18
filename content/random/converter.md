@@ -1,6 +1,6 @@
 ---
 title: Converter
-url: /converter.html
+url: /converter
 styles: [/css/converter.css]
 scripts: [/js/dvorak.js]
 ---

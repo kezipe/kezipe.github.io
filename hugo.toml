@@ -31,8 +31,8 @@ disableKinds = ["taxonomy", "term", "section", "rss"]
     pageRef = "/blog"
     weight = 20
   [[menus.main]]
-    name = "Converter"
-    pageRef = "/converter"
+    name = "Random"
+    pageRef = "/random"
     weight = 30
 
 [permalinks.page]
