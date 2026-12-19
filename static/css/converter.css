@@ -1,5 +1,8 @@
 textarea {
+  box-sizing: border-box;
   width: 100%;
+  /* Inherit the 16px body font: iOS Safari zooms in on focused fields below 16px. */
+  font: inherit;
   min-height: 3rem;
   max-width: 1024px;
 }
@@ -10,18 +13,35 @@ button {
 }
 
 @media screen and (max-width: 1024px) {
+  :root {
+    --button-bar-height: 60px;
+  }
+
   body {
-    margin-top: 36px;
+    margin-top: var(--button-bar-height);
     padding: 0;
   }
 
   #buttonContainer {
+    box-sizing: border-box;
     position: fixed;
     top: 0;
     left: 0;
+    z-index: 1;
+    display: flex;
+    gap: 10px;
+    align-items: center;
     width: 100%;
+    height: var(--button-bar-height);
     background-color: #f2f2f2;
-    padding: 10px;
+    padding: 0 10px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  #buttonContainer button {
+    flex: 1;
+    margin-right: 0;
+    padding: 10px 8px;
+    white-space: nowrap;
   }
 }
